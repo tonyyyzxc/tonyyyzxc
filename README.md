@@ -13,7 +13,7 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,vite,supabase,nodejs,git,github,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,vite,supabase,nodejs,git,github,figma,vscode,mysql" />
 </p>
 
 ---
