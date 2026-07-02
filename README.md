@@ -1,12 +1,4 @@
-<h1 align="center">Hi there!</h1>
-
-<h3 align="center">BSIT Student • Full Stack Dev in Progress • Building things (Eventually)</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&lines=%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it%27s+bad.%22;%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22;%22The+only+way+to+learn+a+new+language+is+by+writing+code+in+it.%22;%22Simplicity+is+the+soul+of+efficiency.%22" alt="Typing SVG" />
-</p>
-
----
+https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHFkZGlyaWR4NmpsZmp5N2ppZnFpcDh0cjZxcjRxN2o2cThzZnUzdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif
 
 ### 🚀 About Me
 
