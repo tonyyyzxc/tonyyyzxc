@@ -1,4 +1,16 @@
-https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHFkZGlyaWR4NmpsZmp5N2ppZnFpcDh0cjZxcjRxN2o2cThzZnUzdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif
+<p align="center">
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHFkZGlyaWR4NmpsZmp5N2ppZnFpcDh0cjZxcjRxN2o2cThzZnUzdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ckr4W2ppxPBeIF8dx4/giphy.gif" width="400" />
+</p>
+
+<h1 align="center">Hi there!</h1>
+
+<h3 align="center">BSIT Student • Full Stack Dev in Progress • Building things (Eventually)</h3>
+
+<p align="center">
+  <em>"Simplicity is the soul of efficiency."</em>
+</p>
+
+---
 
 ### 🚀 About Me
 
