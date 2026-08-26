@@ -10,22 +10,8 @@
 
 ---
 
-### 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,vite,supabase,nodejs,git,github,figma,vscode,mysql" />
-</p>
-
----
-
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tonyyyzxc&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
-
----
-
-<p align="center">
-  <em>"Understand → Do → Break → Fix → Teach"</em>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tonyyyzxc&theme=merko&hide_border=true" width="100%" />
 </p>
